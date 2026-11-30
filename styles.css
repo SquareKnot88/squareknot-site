@@ -45,6 +45,7 @@ h2{font-family:var(--display);font-weight:700;font-size:44px;line-height:1.1;let
 .stats{position:relative;border-top:1px solid var(--line)}
 .stats .wrap{display:flex;flex-wrap:wrap;gap:32px;padding-top:40px;padding-bottom:40px}
 .stat{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.stat .ico{margin-bottom:6px}
 .stat b{font-family:var(--display);font-weight:700;font-size:40px;color:#fff}
 .stat span{font-size:15px;line-height:1.45;color:var(--lilac)}
 
